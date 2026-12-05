@@ -1,0 +1,32 @@
+payload:
+  # OpenAI
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  # Anthropic
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  # Gemini and Antigravity
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN,aistudio.google.com
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+  # Grok and Cursor
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN,api.x.ai
+  - DOMAIN,accounts.spacexsi.com
+  - DOMAIN,accounts.x.ai
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,cursorvm.com
+  - DOMAIN-SUFFIX,cursor-cdn.com
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,cursor.com
+  # Meta Muse
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN,hatch-api.meta.ai
